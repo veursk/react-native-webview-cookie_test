@@ -1,0 +1,22 @@
+# Node.js dependencies
+/backend/node_modules
+/react-web-app/node_modules
+/ReactNativeWebViewApp/node_modules
+
+# 환경 변수 파일
+.env
+.env.*
+
+# 로그 파일
+*.log
+
+# 운영체제별 파일
+.DS_Store
+Thumbs.db
+
+# VSCode 설정
+.vscode/
+
+# 빌드 결과물
+/dist
+/build
